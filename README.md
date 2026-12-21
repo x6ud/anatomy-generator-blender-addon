@@ -8,6 +8,10 @@ This add-on is intended for rough artistic reference; you should still verify it
 
 ![](./Screenshot.png)
 
+## Download
+
+[v0.1.0](https://github.com/x6ud/anatomy-generator-blender-addon/releases/download/v0.1.0/anatomy_gen.zip) (for Blender 5.2)
+
 ## Model credits
 
 Original models by Diego Luján García (@diegoluga), released under
